@@ -1,0 +1,89 @@
+/* body */
+body {
+    font-family: Arial;
+}
+
+/* skip link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: yellow;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* header */
+header {
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* nav */
+.nav {
+    display: flex;
+    justify-content: center;
+    background-color: lightgray;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+/* hover */
+.nav a:hover {
+    color: red;
+}
+
+/* main */
+main {
+    padding: 10px;
+}
+
+/* BOX MODEL cho ảnh */
+img {
+    border: 2px solid black;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* FLEX */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* nth-child */
+.flex img:nth-child(odd) {
+    border-radius: 50%;
+}
+
+/* hover effect */
+img:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+/* footer */
+footer {
+    background-color: lightblue;
+    text-align: center;
+}
